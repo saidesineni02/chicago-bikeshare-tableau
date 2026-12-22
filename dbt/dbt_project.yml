@@ -1,0 +1,20 @@
+name: bikeflow
+version: "1.0"
+profile: bikeflow
+model-paths: [models]
+seed-paths: [seeds]
+test-paths: [tests]
+macro-paths: [macros]
+flags:
+  send_anonymous_usage_stats: false
+
+vars:
+  lake: "{{ env_var('BIKEFLOW_LAKE', '../data/lake') }}"
+  start_date: "2025-12-01"
+  end_date_exclusive: "2026-12-01"
+
+models:
+  bikeflow:
+    staging: {+materialized: view}
+    intermediate: {+materialized: table}
+    marts: {+materialized: table}

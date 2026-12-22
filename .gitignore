@@ -1,0 +1,12 @@
+data/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+hyperd.log
+.user.yml
