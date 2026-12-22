@@ -80,7 +80,7 @@ loaded nor rejected for a stated reason.
 
 - The files do not say how many bikes were docked, or when trucks moved bikes. The station numbers
   show pressure from riders, not empty docks.
-- About 20% of trips have no start station, mostly electric bikes parked away from a dock. They
+- About 20% of trips have no start station, all of them on electric bikes, which can be parked away from a dock. They
   count in the totals but not in the station figures.
 - Rain and trips are compared within temperature ranges. That is a comparison, not proof of cause.
 - Weather is for O'Hare airport, not for each station.
